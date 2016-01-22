@@ -109,8 +109,8 @@ push the view:
 
 static NSString *const kKeychainItemName = @"OAuth2 Sample: Google+";
 
-NSString *kMyClientID = @"abcd";     // pre-assigned by service
-NSString *kMyClientSecret = @"efgh"; // pre-assigned by service; nil for Google services
+NSString *kMyClientID = @"abcd";     // Client ID pre-assigned by service.
+                                     // Client secret is nil for Google services
 
 NSString *scope = @"https://www.googleapis.com/auth/plus.me"; // scope for Google+ API
 
@@ -315,8 +315,8 @@ application should create an authentication object with the appropriate
 constants, like this:
 
 ```Objective-C
-NSString *kMyClientID = @"abcd";     // pre-assigned by service
-NSString *kMyClientSecret = @"efgh"; // pre-assigned by service
+NSString *kMyClientID = @"abcd";     // Pre-assigned by service.
+NSString *kMyClientSecret = @"efgh"; // Pre-assigned by service.
 
 - (GTMOAuth2Authentication *)myCustomAuth {
 
