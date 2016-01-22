@@ -88,12 +88,12 @@ application. Note that delegateQueue support requires iOS 6 or Mac OS X 10.7.
 ### Registering Your Application ###
 
 To sign in to Google services with the Objective-C OAuth 2 controllers, first
-obtain a client ID and secret from the [API Console](https://console.developers.google.com/).
+obtain a client ID from the [Developer Console](https://console.developers.google.com/).
 
-In the console, create a project, then click "API Access" in the left column.
-Create a new Client ID for an **Installed Application** (not a web application)
-type **other** (not iOS).  This will provide Client ID and Secret strings to be
-used with the controller.
+In the console, create a project, then click "API Manager" in the left column.
+Create a new OAuth Client ID for an iOS application, based on its bundle ID.  
+This will provide a Client ID string to be used with the controller. For Google APIs,
+iOS clients do not need a separate client secret string; that can be left nil.
 
 Click "Services" in the left column, and check the list of APIs to verify that
 the needed APIs are turned on for the project.  Any Google APIs not listed in
