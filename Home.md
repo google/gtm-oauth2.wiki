@@ -110,7 +110,7 @@ push the view:
 static NSString *const kKeychainItemName = @"OAuth2 Sample: Google+";
 
 NSString *kMyClientID = @"abcd";     // pre-assigned by service
-NSString *kMyClientSecret = @"efgh"; // pre-assigned by service
+NSString *kMyClientSecret = @"efgh"; // pre-assigned by service; nil for Google services
 
 NSString *scope = @"https://www.googleapis.com/auth/plus.me"; // scope for Google+ API
 
