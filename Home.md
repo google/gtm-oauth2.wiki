@@ -35,15 +35,23 @@ services.
 
 ## Adding the Controllers to Your Project ##
 
-The project has targets for building a static library for iOS and a framework
-for Mac OS X. Alternatively, the source files and xibs may be dragged directly
-into your project file and compiled with your application.
+If you are using CocoaPods, there is an official podspec, `GTMOAuth2`.
+
+There is a checked in Xcode project has targets for building a static library
+for iOS and a framework for Mac OS X. So that can be used as a reference from
+your project.
+
+Alternatively, the source files and xibs may be dragged directly into your
+project file and compiled with your application.
 
 The source files required are:
 
 | _iOS and Mac OS X_ | _iOS_ | _Mac OS X_ |
 | ------------------ | ----- | ---------- |
-| GTMOAuth2Authentication.h/m GTMOAuth2SignIn.h/m GTMHTTPFetcher.h/m | GTMOAuth2ViewControllerTouch.h/m GTMOAuth2ViewTouch.xib | GTMHTTPFetchHistory.h/m GTMOAuth2WindowController.h/m GTMOAuth2Window.xib |
+| GTMOAuth2Authentication.h/m<br/>GTMOAuth2SignIn.h/m<br/>GTMSessionFetcher.h/m | GTMOAuth2ViewControllerTouch.h/m<br/>GTMOAuth2ViewTouch.xib | GTMOAuth2WindowController.h/m<br/>GTMOAuth2Window.xib |
+
+*Note:* If you need iOS 6 (or earlier) support, instead of the
+`GTMSessionFetcher`, use the `GTMHTTPFetcher`.
 
 Add the
 [standard frameworks](https://developer.apple.com/library/ios/#recipes/xcode_help-project_editor/Articles/AddingaLibrarytoaTarget.html')
@@ -59,7 +67,7 @@ When the controller source files are compiled directly into a project that has
 ARC enabled, then ARC must be disabled specifically for the controller source
 files.
 
-To disable ARC for source files in Xcode 4, select the project and the target in
+To disable ARC for source files in Xcode, select the project and the target in
 Xcode. Under the target "Build Phases" tab, expand the Compile Sources build
 phase, select the library source files, then press Enter to open an edit field,
 and type `-fno-objc-arc`  as the compiler flag for those files.
