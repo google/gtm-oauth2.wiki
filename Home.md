@@ -236,7 +236,7 @@ step transparent:
 ```
 
 Similarly, in the
-[Google APIs Client library](https://github.com/google/google-api-objectivec-client)
+[Google APIs Client library](https://github.com/google/google-api-objectivec-client-for-rest)
 and the [Google Data APIs library](https://github.com/google/gdata-objectivec-client)
 the authentication object can be stored in a library service object to authorize
 future API requests:
